@@ -9,7 +9,7 @@ supports it.
 
 Current target: Geometry Dash 2.2091
 
-Current Geode SDK: 6.0.0
+Current Geode SDK: 6.1.0
 
 
 ## Socials
@@ -59,7 +59,7 @@ xdBot includes a rendering system for creating showcase videos.
 ## Building & Installation
 
 1. Multi-platform `.geode` packages (Windows, Android32, Android64) are built via
-   GitHub Actions (`.github/workflows/multi-platform.yml`) using Geode SDK `v6.0.0`.
+   GitHub Actions (`.github/workflows/multi-platform.yml`) using Geode SDK `v6.1.0`.
 2. Or install the combined `.geode` release into your Geode `mods` folder and
    launch Geometry Dash 2.2091.
 
