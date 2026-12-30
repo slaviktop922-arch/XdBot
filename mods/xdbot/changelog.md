@@ -1,5 +1,7 @@
 # v2.8.0
 
+* Updated the build target from Geode SDK v6.0.0 to v6.1.0 for Geometry Dash 2.2091. Android and Windows compatibility is being verified by CI.
+
 * Updated for Geometry Dash 2.2091 and Geode v6.0.0 across Windows (x64) and Android (32-bit & 64-bit).
 * Added GDR2 import/export support plus native importing for 25+ classic & modern macro formats (`.gdr2`, `.tcm`, `.slc`/`.slc2`/`.slc3`, `.ybot`, `.ybf`, `.re`/`.re2`/`.re21`/`.re3`, `.mhr`/`.mhr.json`, `.zbf`, `.echo`/`.echo.json`, `.zr`, `.ddhor`, `.xbot`, `.rbot`, `.kd`, `.replaybot`, `.rsh`, `.uv`, `.thyst`, `.macro`, `.txt`, `.json`, `.xd`, `.gdr`, `.gdr.json`, and compatible `.cml`).
 * Updated FFmpeg API integration to `eclipse.ffmpeg-api` v2.0.0+ (`FetchVTableEvent`) with safer startup/error handling.
