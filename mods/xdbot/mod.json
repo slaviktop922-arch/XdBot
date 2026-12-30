@@ -1,5 +1,5 @@
 {
-	"geode": "6.0.0",
+	"geode": "6.1.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091"
@@ -8,7 +8,7 @@
 	"id": "zilko.xdbot",
 	"name": "xdBot",
 	"developer": "Zilko",
-	"description": "Best Free Bot fr — Geode 6.0.0 / GD 2.2091 multi-platform port with GDR2 & classic macro format support",
+	"description": "Best Free Bot fr — Geode 6.1.0 / GD 2.2091 multi-platform port with GDR2 & classic macro format support",
 	"dependencies": {
 		"eclipse.ffmpeg-api": {
 			"version": ">=v2.0.0",
